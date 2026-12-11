@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <form action="">
+    <h1>공지사항</h1><hr>
+    작성자 : <input type="text" name="a" value="이근영" readonly><br>
+    제목 : <input type="text" name="b">
+    <input type="checkbox" name="" id=""> 공지<br>
+    <br>
+   </form>
+   <form action="">
+    내용 
+    <p>
+        <textarea name="content" rows="10" cols="50"></textarea>
+     </p>
+     <hr>
+     <p>
+        파일첨부 <br>
+        <input type="text" disabled>
+        <button type="submit">파일 첨부</button>
+        <small>선택된 파일 없음</small><br>
+        <input type="text" disabled>
+        <button type="submit">파일 첨부</button>
+        <small>선택된 파일 없음</small><br>
+        <input type="text" disabled>
+        <button type="submit">파일 첨부</button>
+        <small>선택된 파일 없음</small><br>
+        <pre>
+            <small>
+- 파일 확장자가 zip, pdf, hwp, doc, tst, xls, xlsx, ppt, pptx, jpg, jpeg, gif, png, psd, ai인 파일만
+  업로드 하실 수 있습니다. (파일명은 특수문자 +, #, $ 등, 공백 사용 금지)
+- 파일 업로드시 첨부파일 1개당 200mb까지 가능합니다.
+            </small>
+        </pre>
+     </p>
+     <hr>
+     <input type="reset" value="취소">
+     <input type="submit" value="등록">
+   </form>
+</body>
+</html>
