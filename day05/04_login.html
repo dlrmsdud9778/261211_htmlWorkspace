@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: rgb(252, 238, 249);
+        }
+        .container{
+            background-color: rgb(80, 43, 1);
+            width: 300px;
+            border-radius: 10px;
+            padding: 20px 30px;
+            text-align: center;
+            /* 화면 정중앙에 위치 */
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+        .box{
+            height: 35px;
+        }
+        .input{
+            width: 100%;
+            border-radius: 5px;
+            border: none;
+            outline: none;
+            margin-bottom: 10px;
+            padding: 10px;
+            box-sizing: border-box;
+        }
+        .input::placeholder{
+            color: lightgray;
+        }
+        .log:hover{
+            cursor: pointer;
+            text-decoration: underline;
+        }
+        .a{
+            color: white;
+            font-size: 12px;
+            text-decoration: none;
+            margin-top: 50px;
+        }
+        .a:hover{
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <form action="">
+            <input class="input" type="text" name="id" id="id" placeholder="아이디"><br>
+            <input class="input" type="password" name="pw" id="pw" placeholder="비밀번호"><br>
+            <input class="input log" type="submit" value="로그인"><br>
+            <div class="box"></div>
+            <a class="a" href="">비밀번호를 잊어버리셨나요?</a>
+        </form>
+    </div>
+</body>
+</html>

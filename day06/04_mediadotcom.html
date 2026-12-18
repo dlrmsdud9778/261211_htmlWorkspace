@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IN'O</title>
+    <style>
+        body{
+            margin: 0;
+        }
+        .header{
+            color: rgb(116, 77, 7);
+            height: 60px;
+            background-color: rgb(166, 206, 207);
+            font-size: 25px;
+            font-weight: 700;
+            padding: 10px 35px;
+            box-sizing: border-box;
+        }
+        .main-img{
+            /* media query 변경 내용 */
+            background-image: url(../image/jplenio-ocean-3605547_1280.jpg);
+            height: 400px;
+            background-position: center;
+            background-size: cover;
+            box-sizing: border-box;
+        }
+        .discription{
+            color: rgb(192, 185, 177);
+            background-color: rgb(4, 56, 71);
+            padding: 40px 30px;
+            height: 300px;
+            box-sizing: border-box;
+        }
+        .title{
+            font-size: 25px;
+            font-weight: 500;
+            margin-bottom: 20px;
+        }
+        .sub-img1{
+            height: 300px;
+            background-image: url(../image/kanenori-night-view-8306605_1280.jpg);
+            background-position: center;
+            background-size: cover;
+            box-sizing: border-box;
+        }
+        .sub-img2{
+            height: 340px;
+            background-image: url(../image/tf3000-boat-4269033_1280.jpg);
+            background-position: center;
+            background-size: cover;
+            padding: 105px;
+            box-sizing: border-box;
+        }
+        .button{
+            border: 2px solid rgb(166, 206, 207);
+            width: 150px;
+            height: 50px;
+            text-align: center;
+            padding: 9px;
+            margin: auto;
+            box-sizing: border-box;
+        }
+        a{
+            color: rgb(166, 206, 207);
+            text-decoration: none;
+        }
+        .sub-img3{
+            height: 300px;
+            background-image: url(../image/ag2016-mount-fuji-1352353_1280.jpg);
+            background-position: center;
+            background-size: cover;
+            box-sizing: border-box;
+        }
+        @media screen and (min-width : 768px){
+            .sub-img1{
+                height: 400px;
+                width: 50%;
+                float: left;
+            }
+            .sub-img2{
+                height: 200px;
+                width: 50%;
+                float: right;
+            }
+            .sub-img3{
+                height: 200px;
+                width: 50%;
+                float: right;
+            }
+        }
+        @media screen and (min-width : 1280px){
+            .main-img{
+                height: 800px;
+                width: 50%;
+                float: left;
+            }
+            .discription{
+                height: 400px;
+                width: 50%;
+                float: right;
+            }
+            .sub-img1{
+                height: 400px;
+                width: 25%;
+                float: left;
+            }
+            .sub-img2{
+                height: 200px;
+                width: 25%;
+                float: right;
+            }
+            .sub-img3{
+                height: 200px;
+                width: 25%;
+                float: right;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">IN'O</div>
+        <div class="main-img"></div>
+        <div class="discription">
+            <div class="title">
+                Why do we use it?
+            </div>
+            <div class="dis">
+                Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets.
+            </div>
+        </div>
+        <div class="sub-img1"></div>
+        <div class="sub-img2">
+            <div class="button"><a href="">view more</a></div>
+        </div>
+        <div class="sub-img3"></div>
+    </div>
+</body>
+</html>

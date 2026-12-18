@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- 
+        box-sizing : box의 크기를 지정하는 속성
+        width : 컨텐츠의 가로 길이
+        box-sizing에 따라 width의 길이가 컨텐츠의 가로 길이가 될 수도 있고,
+        박스 전체의 가로길이가 될 수도 있음
+        - border-box : width = 컨텐츠의 가로 + 패딩(왼+오) + 테두리(왼+오)
+        - content-box : width = 컨텐츠의 가로 (기본)
+
+        width = 100px / padding = 5px / border = 1px
+        - border-box : 가로길이 (88px) + 5 + 5 + 1 + 1  => 100px
+        - content-box : 가로길이(100xp) + 5 + 5 + 1 + 1 => 112px
+
+        padding : border 안쪽의 여백
+        margin : border 바깥쪽의 여백
+        top bottom left right 전부 별도 설정 가능
+
+        margin : [top=bottom=left=right]; -> 상하좌우여백 = magin: 10px;
+        margin : [top=bpttom] [left=right]; -> 상하 좌우 여백/ magin: 10px 15px;
+        margin : [top] [left=right] [bpttom]; -> 상 좌우 하 여백
+        margin : [top] [right] [bpttom] [left]; -> 시계방향 
+    -->
+    <style>
+        .box{
+            width: 100px;
+            height: 100px;
+            padding: 5px;
+            border: 1px solid black;
+        }
+        .box1{
+            background-color: antiquewhite;
+            box-sizing: border-box;
+        }
+        .box2{
+            background-color: rgb(161, 149, 100);
+            box-sizing: content-box;
+        }
+    </style>
+</head>
+<body>
+    <div class="box box1"></div>
+    <div class="box box2"></div>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+        <!-- 
+        border : 테두리 
+        스타일, 두께, 색 -> 같이 있어야 표현이 가능
+        border-radius : 테두리를 둥글게
+        
+        위(top) 아래(bottom) 왼(left) 오른(right) 별도설정
+        border : 위 아래 왼 오른
+        border-??-style : 테두리 스타일
+        border-??-widthh : 두께
+        border-??-color : 색
+        border-??-radius : 둥글게
+
+        box-shadow : 그림자
+        box-shadow : 수평 수직 [번짐정도|그림자크기] 색상 [방향]
+        box-shadow : 5px 5px 5px gray <-- 예시
+
+        margin : 요소의 바깥쪽 여백
+        inset : 안쪽 방향 그림자
+        -->
+
+
+
+        <style>
+            @font-face {
+            font-family: PoorStory-Regular;
+            src: url(../font/Poor_Story/PoorStory-Regular.ttf);
+            }
+            @font-face {
+            font-family: BagelFatOne-Regular;
+            src: url(../font/Poor_Story/BagelFatOne-Regular.ttf);
+            }
+            .box{
+                width: 300px;
+                height: 50px;
+                text-align: center;
+                line-height: 50px;
+                box-shadow: 5px 5px 10px gray;
+            }
+
+            .box1{
+                background-color: red;
+            }
+            .box2{
+                background-color: yellow;
+            }
+            .box3{
+                background-color: blue;
+            }
+            /*  */
+        </style>
+<body>
+        <div class="box box1">hello</div>
+        <div class="box box2">hello</div>
+        <div class="box box3">hello</div>
+
+    <!--  -->
+</body>
+</html>

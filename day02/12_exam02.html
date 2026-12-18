@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /*.naver{
+            width: 100px;
+            height: 50px;
+            color: rgb(231, 68, 177);
+            background-color: aquamarine;
+        }
+        .google{
+            width: 100px;
+            height: 50px;
+            color: rgb(68, 179, 231);
+            background-color: rgb(177, 54, 24);
+        }
+        .go>a{
+            color: darkorange;
+        }*/
+
+        .naver a{
+            color: aqua;
+        }
+        .google a{
+            color: rgb(255, 0, 85);
+        }
+        .youtube a{
+            color: rgb(51, 255, 0);
+        }
+        a{
+            text-decoration: none;
+        }
+        a:hover{
+            text-decoration: underline;
+        }
+        a:visited{
+            color: black;
+        }
+    </style>
+</head>
+<body>
+    <!-- <a href="http://naver.com" target="_blank"><div class="naver">naver</div></a> -->
+    
+
+    <!-- 
+        naver, google, youtube div를 만들어 각 사이트에 연결되게 하고
+        각자 글자식 다르게 만들어주기 color
+    -->
+
+    <div class="naver"><a href="http://naver.com" target="_blank">naver</a></div>
+    <div class="google"><a href="http://google.com" target="_blank">google</a></div>
+    <div class="youtube"><a href="http://youtube.com" target="_blank">youtube</a></div>
+
+    <style>
+        ol>li:nth-child(even){
+            color: blue;
+        }
+        ol>li:nth-child(3n){
+            color: brown;
+        }
+        ol>li:first-child, li:last-child{
+            font-weight: 700;
+        }
+    </style>
+    <ol>
+        <li>hello css</li>
+        <li>hello css</li>
+        <li>hello css</li>
+        <li>hello css</li>
+        <li>hello css</li>
+        <li>hello css</li>
+        <li>hello css</li>
+        <li>hello css</li>
+        <li>hello css</li>
+        <li>hello css</li>
+    </ol>
+
+
+</body>
+</html>

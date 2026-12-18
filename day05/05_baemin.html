@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- 
+        
+    -->
+    <style>
+        body{
+            background-color: rgb(50, 233, 233);
+        }
+        @font-face{
+            font-family: BMHANNAPro;
+            src: url(../font/BMHANNAPro.ttf);
+        }
+        .box{
+            text-align: center;
+            margin: 50px auto;
+        }
+        .box1{
+            font-size: 60px;
+            font-family: "BMHANNAPro", cursive;
+        }
+        .box2{
+            font-size: 30px;
+            font-family: "BMHANNAPro", cursive;
+        }
+        .container{
+            background-color: white;
+            width: 300px;
+            text-align: center;
+            border-radius: 10px;
+            padding-bottom: 20px;
+        }
+        .menu{
+            margin-bottom: 20px;
+        }
+        .name{
+            font-size: 20px;
+            font-weight: bold;
+        }
+        .class{
+            padding-left: 7px;
+            padding-right: 7px;
+        }
+        .img{
+            border-radius: 10px 10px 0 0;
+            margin-bottom: 20px;
+        }
+        .p1{
+            text-decoration: line-through;
+        }
+        a{
+            color: blue;
+            font-weight: 600;
+            text-decoration: none;
+        }
+        a:hover{
+            text-decoration: underline;
+        }
+        .mark{
+            width: 100px;
+            height: 100px;
+            position: fixed;
+            bottom: 50px;
+            right: 50px;
+            animation: move 1s infinite;
+        }
+        .man{
+            width: 100px;
+            border-radius: 20px;
+            
+        }
+        @keyframes move{
+            from{margin-right: 10px;}
+            50%{margin-right: 50px;}
+            to{margin-right: 10px;}
+        }
+    </style>
+</head>
+<body>
+    <div class="box box1">배달의 민족</div>
+    <div class="box box2">넌 배달할 때가 제일 멋있어</div>
+
+    <div class="box container">
+        <img class="img" src="../image/sushi.jpg" width="300px" height="200px">
+        <div class="menu name">맛있는 초밥</div>
+        <div class="menu class">주머니가 가벼운 당신의 마음까지 생각한 착한 가격</div>
+        <div class="menu price">
+            <span class="price p1">25,000원</span>
+            <span class="price">15,000원</span>
+        </div>
+        <div class="menu a"><a href="">바로 결제</a></div>
+    </div>
+
+    <div class="box container">
+        <img class="img" src="../image/burger.jpg" width="300px" height="200px">
+        <div class="menu name">맛있는 버거</div>
+        <div class="menu class">주머니가 가벼운 당신의 마음까지 생각한 착한 가격</div>
+        <div class="menu price">
+            <span class="price p1">14,000원</span>
+            <span class="price">10,000원</span>
+        </div>
+        <div class="menu a"><a href="">바로 결제</a></div>
+    </div>
+    
+    <div class="box container">
+        <img class="img" src="../image/chicken.jpg" width="300px" height="200px">
+        <div class="menu name">맛있는 치킨</div>
+        <div class="menu class">주머니가 가벼운 당신의 마음까지 생각한 착한 가격</div>
+        <div class="menu price">
+            <span class="price p1">30,000원</span>
+            <span class="price">23,000원</span>
+        </div>
+        <div class="menu a"><a href="">바로 결제</a></div>
+    </div>
+
+    <div class="box container">
+        <img class="img" src="../image/피자.jpg" width="300px" height="200px">
+        <div class="menu name">맛있는 피자</div>
+        <div class="menu class">주머니가 가벼운 당신의 마음까지 생각한 착한 가격</div>
+        <div class="menu price">
+            <span class="price p1">30,000원</span>
+            <span class="price">25,000원</span>
+        </div>
+        <div class="menu a"><a href="">바로 결제</a></div>
+    </div>
+
+    <div class="box container">
+        <img class="img" src="../image/EQR.png" width="300px" height="200px">
+        <div class="menu name">맛있는 떡볶이</div>
+        <div class="menu class">주머니가 가벼운 당신의 마음까지 생각한 착한 가격</div>
+        <div class="menu price">
+            <span class="price p1">17,000원</span>
+            <span class="price">14,000원</span>
+        </div>
+        <div class="menu a"><a href="">바로 결제</a></div>
+    </div>
+
+    <div class="mark">
+        <img class="man" src="../image/배민.jpg" alt="">
+    </div>
+</body>
+</html>

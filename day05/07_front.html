@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>front</title>
+    <!-- 
+        html 요소 중 내부적으로 여백을 가지고 있는 태그들이 있음.
+        up / p / h~     a-> 원래 태그가 가지고 있는 기본 속성을 없애주는 역할 css
+        reset.css
+        외부 링크를 가져오는 방법
+        - link 태그를 이용하는 방법
+        - css import 하는 방법
+
+        - css 단위
+          px : pixel
+          % : 부모기준 %
+          em : 배수 (부모 기준의 배수)
+          rem : root배수 (문서값 기준 배수)
+          deg : 각도
+          vw : 모니터 기준 너비 (브라우저)
+          vh : 모니터 기준 높이 (브라우저)
+    -->
+    <style>
+        body{
+            background-image: url(../image/timjl-milky-way-10427641.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            background-color: black;
+        }
+        .head{
+            padding: 0 7px;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+        }
+        .name{
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        .right{
+            display: flex;
+            justify-content: space-between;
+        }
+        .menu{
+            margin: 10px;
+        }
+        .menu:hover{
+            cursor: pointer;
+            color: rgb(139, 125, 153);
+        }
+        .main{
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+        }
+        .front{
+            font-weight: 700;
+            width: 500px;
+            color: white;
+            font-size: 40px;
+        }
+        button{
+            border: 1px solid black;
+            background-color: rgb(255, 255, 255);
+            width: 150px;
+            height: 40px;
+            padding: 5px;
+            margin: 10px;
+            box-sizing: border-box;
+            border-radius: 5px;
+            transition: 0.5s;
+        }
+        a{
+            color: black;
+            text-decoration: none;
+        }
+        button:hover{
+            cursor: pointer;
+            background-color: rgb(127, 112, 139);
+            color: white;
+            font-weight:700;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="head">
+            <div class="name">DESIGN</div>
+            <div class="right">
+                <div class="menu">HOME</div>
+                <div class="menu">LOGIN</div>
+                <div class="menu">SIGNUP</div>
+                <div class="menu">BRAND</div>
+            </div>
+        </div>
+    </header>
+    <main class="main">
+        <div class="front">Welcome to Front-End World</div>
+        <div><a href=""><button>Learn More</button></a></div>
+    </main>
+</body>
+</html>
