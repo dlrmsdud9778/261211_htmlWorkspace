@@ -1,0 +1,676 @@
+@import url(reset.css);
+body{
+    font-size: 10px;
+}
+.wrap{
+    min-height: 1400px;
+}
+/* .inner : 1360px */
+.inner{
+    width: 1360px;
+    margin: auto;
+    box-sizing: border-box;
+}
+/* con-box : padding 120px 0*/
+.con-box{
+    padding: 120px 0;
+}
+/* header */
+header{
+    /* 메뉴 스티키 값 설정 */
+    position: sticky;
+    top: 0;
+    background-color: white;
+}
+header .top, .menu{
+    border-bottom: 1px solid gray;
+    padding: 10px 0;
+}
+header .top a, .menu a{
+    color: gray;
+    font-weight: 500;
+    letter-spacing: -2px;
+}
+header .top a{
+    font-size: 13px;
+}
+header .inner{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+header .inner .top-left>ul, .top-right>ul{
+    display: flex;
+}
+header .inner .top-left>ul>li, .top-right>ul>li{
+    margin: 0 13px;
+}
+header .inner .top-right li{
+    font-size: 13px;
+    color: gray;
+}
+header .inner .top-right svg{
+    width: 15px;
+    position: relative;
+    top: -4px;
+    left: -15px;
+}
+header .inner .top-right svg>path{
+    stroke: gray;
+}
+header .menu .menu-left{
+    display: flex;
+    align-items: center;
+}
+header .menu .menu-left img{
+    margin-right: 70px;
+}
+header .menu .menu-left ul{
+    display: flex;
+}
+header .menu .menu-left ul>li{
+    margin: 0 35px;
+}
+header .menu .menu-left ul>li>a{
+    font-size: 17px;
+    color: black;
+}
+header .menu .menu-right{
+    width: 90px;
+    height: 35px;
+    border: 1px solid rgb(0, 74, 0);
+    border-radius: 50px;
+    align-content: center;
+}
+header .menu .menu-right>a{
+    font-size: 13px;
+    letter-spacing: -1px;
+    color: rgb(0, 74, 0);
+    font-weight: 600;
+}
+#g{
+    color: rgb(0, 74, 0);
+}
+.after::after{
+    content: "";
+    display: inline-block;
+    width: 1px;
+    height: 13px;
+    background-color: rgb(187, 187, 187);
+    position: relative;
+    top: 2px;
+    left: 13px;
+}
+/* slide */
+/* 807px - 130px => 677px */
+main .slide{
+    width: 100%;
+    height: 677px;
+    background-image: url(../image/민속박물관_이미지/메인1_max.jpeg);
+    background-position: center;
+    background-size: cover;
+}
+main .slide .arrow-box{
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+    position: relative;
+    top: 250px;
+}
+main .slide .arrow-box .arrow{
+    width: 68px;
+    height: 68px;
+    background-color: rgba(255, 255, 255, 0.309);
+    text-align: center;
+    align-content: center;
+}
+main .slide .arrow-box .arrow>svg>path{
+    /* 화살표 색 => 흰색 */
+    stroke: white;
+}
+main .slide .arrow-box .arrow1{
+    position: relative;
+    left: -150px;
+}
+main .slide .arrow-box .arrow2{
+    position: relative;
+    right: -150px;
+}
+main .slide .slide-main1{
+    color: white;
+    font-size: 50px;
+    text-align: left;
+    padding: 60px 0 0 0;
+}
+main .slide .slide-main1>h1{
+    margin: 15px 0;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+main .slide .slide-sub{
+    color: white;
+    font-weight: 700;
+    padding: 60px 0;
+    text-align: left;
+}
+main .slide .slide-sub>h3{
+    font-size: 30px;
+    margin-bottom: 15px;
+    letter-spacing: -1px;
+}
+
+/* left : 1060*80  right : 268*80 */
+main .slide-time{
+    display: flex;
+}
+main .time-left{
+    width: 1060px;
+    height: 80px;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+main .time-left1{
+    display: flex;
+    margin-right: 30px;
+}
+main .time-left1>svg{
+    margin: 0 10px;
+}
+main .time-left1>div{
+    font-size: 1.2rem;
+    font-weight: 600;
+    padding-top: 10px;
+}
+main .time-left ul{
+    display: flex;
+    justify-content: center;
+}
+main .time-left ul>li{
+    margin: 0 30px;
+    font-size: 1.2rem;
+}
+main .time-left ul>li>span{
+    margin-right: 20px;
+}
+main .time-left ul>li>strong{
+    font-weight: 700;
+}
+
+main .time-right{
+    width: 268px;
+    height: 80px;
+    background-color: #00523c;
+    text-align: center;
+    align-content: center;
+}
+main .time-right svg{
+    width: 30px;
+    height: 30px;
+    margin-right: 10px;
+}
+main .time-right svg>path{
+    stroke: white;
+}
+main .time-right span{
+    color: white;
+    font-size: 1.2rem;
+    font-weight: 600;
+    letter-spacing: -1px;
+    position: relative;
+    top: -6px;
+}
+/* con1  특별전시 / 상설전시 */
+.con1 .inner{
+    display: flex;
+    justify-content: space-between;
+}
+
+/* spcial 336*645 */
+.con1 .con1-left{
+    width: 336px;
+    margin-right: 50px;
+}
+.con1 .con1-right{
+    width: calc(100% - 386px);
+}
+.con1 .top{
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 2px solid black;
+    padding-bottom: 30px;
+    margin-bottom: 40px;
+}
+.con1 .top-left{
+    font-size: 35px;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+.con1 .top-right img{
+    /* + */
+    width: 32px;
+    height: 32px;
+}
+.con1 .special-img img{
+    /* img size 336*476 */
+    width: 336px;
+    height: 476px;
+}
+/* general 320*200 */
+.con1 .general-img img{
+    width: 320px;
+    height: 200px;
+    margin-right: 30px;
+}
+.con1 .general-img .img{
+    display: flex;
+    align-items: center;
+    margin: 30px 0;
+    border-bottom: 2px solid gray;
+    padding-bottom: 30px;
+}
+
+/* discription */
+.con1 .discription strong{
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+.con1 .discription>p:nth-of-type(1){
+    font-size: 18px;
+    font-weight: 500;
+    margin: 15px 0 20px 0;
+    letter-spacing: -1px;
+}
+.con1 .discription>p:nth-of-type(2){
+    font-size: 17px;
+    color: gray;
+    margin: 15px 0 25px 0;
+    letter-spacing: -1px;
+    /* 한 줄의 높이 */
+    line-height: 1.5;
+}
+.con1 .discription>div{
+    letter-spacing: -1px;
+    font-size: 1rem;
+}
+.con1 .discription>div>svg{
+    position: relative;
+    left: 5px;
+    top: 3px;
+}
+
+/* con2 */
+.con2{
+    background-image: url(../image/민속박물관_이미지/main_deco_bg_01-D3jcpFS4.jpeg);
+    background-position: center;
+    background-size: cover;
+}
+.con2 .title{
+    font-size: 3rem;
+    font-weight: 700;
+    text-align: center;
+    letter-spacing: -2px;
+}
+.con2 .sub-title{
+    font-size: 1.3rem;
+    text-align: center;
+    margin: 30px 0 60px 0;
+    letter-spacing: -2px;
+}
+.con2 .sub-title>b{
+    font-weight: 600;
+    color: #005E3C;
+}
+.con2 .sub-title>span:nth-of-type(1){
+    font-size: 5px;
+    color: rgb(124, 172, 124);
+    padding: 15px;
+}
+.con2 .sub-title>span:nth-of-type(2){
+    color: #666666;
+}
+.con2 .story{
+    display: flex;
+    justify-content: space-around;
+    margin: 20px 0 50px 0;
+}
+.con2 .story .story-img{
+    margin-bottom: 20px;
+}
+.con2 .story .story-img>img{
+    width: 318px;
+    height: 400px;
+}
+.con2 .story .story-box .story-age{
+    width: 50px;
+    height: 30px;
+    font-size: 14px;
+    font-weight: 700;
+    color: white;
+    text-align: center;
+    padding-top: 8px;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+}
+.con2 .story .story-box .u{
+    background-color: #1CB2A9;
+}
+.con2 .story .story-box .c{
+    background-color: #358CDC;
+}
+.con2 .story .story-box .story-title{
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: -2px;
+    margin-bottom: 15px;
+}
+.con2 .story .story-box .story-days{
+    font-size: 18px;
+    letter-spacing: -2px;
+    color: gray;
+}
+.con2 .show, .con3 .show{
+    width: 173.5px;
+    height: 48px;
+    border: 1px solid black;
+    font-size: 1rem;
+    font-weight: 500;
+    text-align: center;
+    align-content: center;
+    margin: 100px auto 0;
+}
+.con3{
+    background-image: url(../image/민속박물관_이미지/main_escape_bg_pc-D0RSiOJB.jpeg);
+    background-position: center;
+    background-size: cover;
+}
+.con3 .title{
+    font-size: 2.8rem;
+    font-weight: 700;
+    text-align: center;
+}
+.con3 .sub-title{
+    font-size: 1.2rem;
+    font-weight: 500;
+    text-align: center;
+    margin: 30px 0 60px 0;
+    letter-spacing: -1.5px;
+    color: rgb(94, 93, 93);
+}
+.con3 .mid{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.con3 .arrow{
+    width: 68px;
+    height: 68px;
+    background-color: gray;
+    background-position: center;
+    background-repeat: no-repeat;
+    filter: invert(100%);
+    margin: 20px;
+}
+.con3 .left-arrow{
+    background-image: url(../image/민속박물관_이미지/다운로드\ \(4\).svg);
+}
+.con3 .right-arrow{
+    background-image: url(../image/민속박물관_이미지/다운로드\ \(3\).svg);
+}
+.con3 .mid-main{
+    width: 1072px;
+    height: 456px;
+    box-shadow: 5px 5px 70px rgb(219, 219, 219);
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+}
+.con3 .mid-main .left-box{
+    background-image: url(../image/민속박물관_이미지/방탈출\ 뒷배경.jpg);
+    background-position: center;
+    background-size: cover;
+    width: 429px;
+    height: 456px;
+    position: relative;
+    box-sizing: border-box;
+}
+.con3 .mid-main .left-box img{
+    width: 240px;
+    height: 336px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    box-shadow: 0 0 20px rgb(36, 35, 35);
+}
+.con3 .mid-main .right-box{
+    background-color: white;
+    width: calc(100% - 429px);
+    padding: 100px 150px 0 80px;
+    box-sizing: border-box;
+}
+.con3 .mid-main .right-box .right-title{
+    font-size: 35px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 25px;
+    letter-spacing: -1px;
+}
+.con3 .mid-main .right-box .right-discription{
+    font-size: 1rem;
+    line-height: 1.2;
+    margin-bottom: 40px;
+    color: #666666;
+    letter-spacing: -1px;
+}
+.con3 .mid-main .right-box .sub{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 40px;
+}
+.con3 .mid-main .right-box .box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.con3 .mid-main .right-box .star-box{
+    margin-right: 40px;
+}
+.con3 .mid-main .right-box .star-box>.star{
+    background-image: url(../image/민속박물관_이미지/다운로드\ \(15\).svg);
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 36px;
+    height: 36px;
+    background-color: #f7f7f7;
+    border-radius: 50%;
+}
+.con3 .mid-main .right-box .time-box>.time{
+    background-image: url(../image/민속박물관_이미지/다운로드\ \(21\).svg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: 18px 18px;
+    width: 36px;
+    height: 36px;
+    background-color: #f7f7f7;
+    border-radius: 50%;
+}
+.con3 .mid-main .right-box .box span{
+    font-size: 18px;
+    letter-spacing: -1px;
+    margin: 0 10px;
+    font-weight: 600;
+}
+.con3 .mid-main .right-box .box .stars>.y{
+    /* 오렌지색 img -> 색변경 */
+    filter: brightness(0) saturate(100%) invert(64%) sepia(97%) saturate(1831%) hue-rotate(360deg) brightness(102%) contrast(106%);
+}
+.con3 .mid-main .right-box .box .stars{
+    margin: 3px;
+}
+.con3 .mid-main .right-box .time-box>span:nth-of-type(2){
+    color: gray;
+    font-size: 16px;
+    font-weight: normal;
+}
+.con3 .mid-main .right-show{
+    background-color: #005E3C;
+    width: 180px;
+    height: 50px;
+    text-align: center;
+    align-content: center;
+}
+.con3 .mid-main .right-show>a{
+    color: white;
+    font-size: 1rem;
+    font-weight: 500;
+}
+.con4 .inner{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.con4 .inner>a{
+    color: white;
+}
+.con4 .box{
+    width: 656px;
+    height: 280px;
+    padding: 0 20px;
+    box-sizing: border-box;
+    position: relative;
+    margin: 8px;
+}
+.con4 .left-box{
+    background: linear-gradient(rgba(0,0,0,0.3), rgba(0, 0, 0, 0.7)), url(../image/민속박물관_이미지/전통혼례장.jpeg);
+    background-position: center;
+    background-size: cover;
+}
+.con4 .right-box{
+    background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.7)), url(../image/민속박물관_이미지/민속기념품점.jpeg);
+    background-position: center;
+    background-size: cover;
+}
+.con4 .banner-box{
+    position: absolute;
+    bottom: 30px;
+    left: 30px;
+}
+.con4 .banner-box>p:first-child{
+    font-size: 30px;
+    font-weight: 700;
+    letter-spacing: -2px;
+    margin-bottom: 20px;
+}
+.con4 .banner-box>p:last-child{
+    font-size: 18px;
+    font-weight: 500;
+    letter-spacing: -1px;
+}
+.con5{
+    background: linear-gradient(90deg, #005e3c 50%, #003f28 50%);
+    padding: 0;
+    box-sizing: border-box;
+}
+.con5 .inner{
+    display: flex;
+    justify-content: start;
+}
+.con5 .inner>a{
+    color: white;
+}
+.con5 .box{
+    display: flex;
+    align-items: center;
+    width: 664px;
+    height: 100px;
+    margin-right: 50px;
+}
+.con5 .box .icon{
+    width: 48px;
+    height: 48px;
+    align-content: center;
+    border-radius: 50%;
+    margin-right: 20px;
+    background-color: #012e08
+}
+.con5 .box .icon .icon-left{
+    width: 48px;
+    height: 48px;
+    align-content: center;
+    background-image: url(../image/민속박물관_이미지/다운로드\ \(14\).svg);
+    background-repeat: no-repeat;
+    background-position: center;
+    filter: invert(100%);
+    background-size: 27px 27px;
+}
+.con5 .box .icon .icon-right{
+    width: 48px;
+    height: 48px;
+    align-content: center;
+    background-image: url(../image/민속박물관_이미지/다운로드\ \(9\).svg);
+    background-repeat: no-repeat;
+    background-position: center;
+    filter: invert(100%);
+}
+.con5 .box span{
+    font-size: 20px;
+    font-weight: 700;
+}
+.con5 .box img{
+    width: 36px;
+    height: 36px;
+    filter: invert(100%);
+    padding-left: 450px;
+}
+/* footer */
+footer{
+    padding: 50px 0;
+}
+footer .top{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+footer .top .right-top>ul{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+footer .top .right-top>ul>li{
+    color: black;
+    font-size: 1rem;
+    font-weight: 400;
+    letter-spacing: -1px;
+    margin: 0 10px;
+}
+footer .bt{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+footer .bt .left-top{
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 30px;
+}
+footer .bt .left-top>a>img{
+    width: 14px;
+}
+
+footer .fixed-top{
+    width: 40px;
+    height: 40px;
+    position: fixed;
+    bottom: 30px;
+    right: 50px;
+    background-color: white;
+    border-radius: 50%;
+    box-shadow: 0 0 3px rgb(91, 91, 91);
+    text-align: center;
+    align-content: center;
+}
