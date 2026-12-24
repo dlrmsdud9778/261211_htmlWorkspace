@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>함수의 파라미터와 리턴타입</h1>
+    <!-- 
+        파라미터의 개수는 제한이 없음, 많으면 관리가 힘듬
+        파라미터의 타입도 제한이 없음, 전달된 내용을 그대로 사용
+        파라미터를 넣을 때 더 조심해야함
+        파라미터의 변수명은 외부 변수명과 같아도, 달라도 상관 없음
+        return의 유무에 따라 리턴값을 받을 수도 있고, 그냥 종료될 수도 있음
+        return의 위치에 따라 종료시점이 결정됨
+    -->
+        <script>
+            // 일반적으로 변수는 위에 묶어서 먼저 선언
+            let name1 = '홍길동';
+            let name2 = "흰둥이";
+
+            function callName(name) {
+                let myName = "짱구";
+                console.log('파라미터로 받은 name -> ' + name);
+                console.log('함수 내부에 선언된 myName -> ' + myName); // 인지 가능
+                console.log('함수 외부에 선언되어있는 name1 -> ' + name1); // 인지 가능
+                // 함수 호출 전에 변수가 인지되어야 가능 / 아니면 불가능
+                console.log('함수 외부에 선언되어있는 name2 -> ' + name2); // 인지 불가능
+            }
+
+            callName("짱아");
+            callName("짱아");
+
+            // return이 있는 함수
+            function sum(num1, num2) {
+                return num1+num2;
+            }
+
+            let result = sum(10,20);
+            console.log(result);
+            console.log(sum(100,200));
+
+            // 표현식 함수 : react, js 라이브러리 등에서 많이 사용 되는 형식
+            const myFunction = function(param){
+                return `hello myFunction ${param}`;
+            }
+
+            let result2 = myFunction('hong');
+            console.log(result2);
+
+            // 화살표함수 : arrowFunction -> java 람다식 비슷한 형태
+            // java ->   / =>
+            const arrowFunction = (param1, param2) => {
+                return param1 + param2;
+            }
+
+            let result3 = arrowFunction(1000,2000);
+            console.log(result3);
+
+            // 함수 생성
+            // 파라미터로 이름과 취미 입력받아서 콘솔에 출력
+            // 홍길동은 독서를 좋아합니다.
+            // function / 표현식 / 화살표함수
+
+            // 기본형함수
+            function myHobby(name, hobby) {
+                return `${name}의 취미는 ${hobby}입니다.`;
+            }
+            let hResult1 = myHobby('홍길동', '독서');
+            console.log(hResult1);
+            
+            // 표현식함수
+            const myHobby2 = function(name2,hobby2){
+                return `${name2}의 취미는 ${hobby2}입니다.`;
+            }
+            let hResult2 = myHobby2('짱구', '게임');
+            console.log(hResult2);
+
+            // 화살표함수
+            const myHobby3 = (name3, hobby3) => {
+                return `${name3}의 취미는 ${hobby3}입니다.`;
+            }
+            let hResult3 = myHobby3('짱아','그림그리기');
+            console.log(hResult3);
+
+            </script>
+</body>
+</html>

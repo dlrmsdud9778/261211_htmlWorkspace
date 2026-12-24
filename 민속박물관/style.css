@@ -628,6 +628,9 @@ main .time-right span{
     padding-left: 450px;
 }
 /* footer */
+#b{
+    color: blue;
+}
 footer{
     padding: 50px 0;
 }
@@ -648,6 +651,32 @@ footer .top .right-top>ul>li{
     letter-spacing: -1px;
     margin: 0 10px;
 }
+footer .top .right-bt{
+    display: flex;
+    justify-content: end;
+}
+footer .top .right-bt .family-site{
+    width: 168px;
+    height: 38px;
+    background-color: rgb(241, 241, 241);
+    border-radius: 50px;
+    padding: 10px 30px;
+    box-sizing: border-box;
+    margin-right: 30px;
+    font-size: 15px;
+    color: rgb(84, 84, 84);
+    position: relative;
+    letter-spacing: -1px;
+}
+footer .top .right-bt .family-site>img{
+    position: absolute;
+    width: 15px;
+    top: 12px;
+    right: 20px;
+}
+footer .top .right-bt .icon>img{
+    margin: 0 5px;
+}
 footer .bt{
     display: flex;
     justify-content: space-between;
@@ -658,10 +687,71 @@ footer .bt .left-top{
     font-weight: 500;
     margin-bottom: 30px;
 }
+footer .bt .left-top>img{
+    width: 15px;
+    padding-left: 10px;
+}
+footer .bt .left-mid{
+    font-size: 15px;
+    margin-bottom: 40px;
+}
+footer .bt .left-mid span{
+    font-size: 1rem;
+    letter-spacing: -1px;
+    margin: 0 10px;
+    color: rgb(88,88,88);
+}
+footer .bt .left-mid .mid2{
+    margin: 5px 0;
+}
+footer .bt .left-bt{
+    font-size: 14px;
+    letter-spacing: -1px;
+}
+footer .bt .bt-right{
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+footer .bt .bt-right1{
+    margin-right: 30px;
+    display: flex;
+    align-items: center;
+}
+footer .bt .bt-right2{
+    display: flex;
+    align-items: center;
+}
+footer .bt .bt-right1 .img{
+    width: 40px;
+    height: 40px;
+    background-image: url(../image/민속박물관_이미지/footer_mark_ismsp-gCa7SLmm.png);
+    background-position: center;
+    background-size: cover;
+    margin-right: 10px;
+}
+footer .bt .bt-right2 .img{
+    width: 44px;
+    height: 31px;
+    background-image: url(../image/민속박물관_이미지/footer_mark_service-Bb-xvGQT.png);
+    background-position: center;
+    background-size: cover;
+    margin-right: 10px;
+}
+footer .bt .bt-right1 span{
+    font-size: 12px;
+    margin: 0 10px;
+    letter-spacing: -1px;
+    color: rgb(59, 59, 59);
+}
+footer .bt .bt-right2 div{
+    font-size: 12px;
+    letter-spacing: -1px;
+    color: rgb(59, 59, 59);
+}
 footer .bt .left-top>a>img{
     width: 14px;
 }
-
 footer .fixed-top{
     width: 40px;
     height: 40px;
@@ -673,4 +763,7 @@ footer .fixed-top{
     box-shadow: 0 0 3px rgb(91, 91, 91);
     text-align: center;
     align-content: center;
+}
+footer .fixed-top svg>path{
+    stroke: #003809;
 }
