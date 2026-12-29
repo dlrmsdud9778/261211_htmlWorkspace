@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        fieldset{
+            width: 300px;
+        }
+        table{
+            border-collapse: collapse;
+        }
+        table td{
+            border: 1px solid black;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>자바스크립트 객체 생성</h1>
+    <fieldset>
+        <legend>나의 소개</legend>
+        이름 : <input type="text" id="name" placeholder="이름"> <br>
+        주소 : <input type="text" id="address" placeholder="주소"> <br>
+        나이 : <input type="text" id="age" placeholder="나이"> <br>
+        좋아하는 리스트 <br>
+        1. : <input type="text" id="favor1"> <br>
+        2. : <input type="text" id="favor2"> <br>
+        3. : <input type="text" id="favor3"> <br>
+        이메일 : <input type="text" id="email" placeholder="이메일"> <br>
+        <button id="btn">객체로 생성</button>
+    </fieldset>
+
+    <button id="tableBtn">테이블 생성</button>
+    <table id="table"></table>
+
+    <script>
+        // 입력된 me 객체를 이용하여 table 완성
+        const me = {
+            name:'',
+            address:'',
+            age:'',
+            favors:{
+                favor1:'',
+                favor2:'',
+                favor3:''
+            },
+            email:''
+        };
+        const name = document.getElementById('name');
+        const address = document.getElementById('address');
+        const age = document.getElementById('age');
+        const favor1 = document.getElementById('favor1');
+        const favor2 = document.getElementById('favor2');
+        const favor3 = document.getElementById('favor3');
+        const email = document.getElementById('email');
+
+        document.getElementById('tableBtn').addEventListener('click', () => {
+            const table = document.getElementById('table');
+            let str = '<tbody>';
+                str += `<tr><td>이름</td><td>${me.name}</td></tr>`;
+                str += `<tr><td>주소</td><td>${me.address}</td></tr>`;
+                str += `<tr><td>나이</td><td>${me.age}</td></tr>`;
+                str += `<tr><td>좋아하는리스트}</td></tr>
+                    <ul>
+                        <li>${me.favors.favor1}</li>
+                        <li>${me.favors.favor2}</li>
+                        <li>${me.favors.favor3}</li>
+                    </ul>
+                    </td></tr>`;
+                str += `<tr><td>이메일</td><td>${me.email}</td></tr>`;
+                str += '</tbody>';
+            table.innerHTML = str;
+        });
+
+        // 버튼을 클릭하면 me 객체를 내가 입력한 형태로 채워서 콘솔에 출력
+        document.getElementById('btn').addEventListener('click', function(){
+            me.name = name.value;
+            me.address = address.value;
+            me.age = age.value;
+            me.favors.favor1 = favor1.value;
+            me.favors.favor2 = favor2.value;
+            me.favors.favor3 = favor3.value;
+            me.email = email.value;
+            console.log(me);
+        });
+    </script>
+
+    
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>향상된 for</h1>
+    <!-- 
+        for in / for of
+        for( 변수 : 리스트 ){   => JAVA => : 대신 in 또는 of를 사용
+            실행;
+        }
+
+        - for in : object 객체 안에서 내용을 탐색할 때 사용 {key:value}
+          for ( let key in object ){
+            code;
+            object.key = value 가 리턴됨
+          }
+
+        - for of : array 배열 안의 내용을 탐색할 때 사용 [ 1,2,3,4 ]
+          for (let value of array){
+            code;
+          }
+    -->
+
+    <script>
+        const people = ['kim', 'lee', 'park', 'choi'];
+        console.log(people);
+
+        // index 번지가 필요할 때 / 원본의 변경이 필요
+        for(let i=0; i<people.length; i++){
+            console.log(people[i]);
+        }
+        
+        // 원본은 변경 안됨
+        for(let p in people){
+            console.log(p);
+        }
+        // key 가져옴
+
+        for(let p of people){
+            console.log(p);
+        }
+        // value 값을 가져옴
+
+        // --------------------------
+
+        const me = {
+            name:'hong',
+            age:20,
+            email:'123@naver.com'
+        }
+        
+        console.log("--for in--");
+        for (let key in me) {
+            // keyName 이 변수로 존재할 경우 => 객체명[key변수명]
+            console.log(key + ":" +me[key]);
+        }
+
+        // --------------------------
+        console.log("---------------");
+
+        const member ={
+            name : 'park',
+            age : 30,
+            favors: ['baseball', 'game', 'movie']
+        }
+
+        for (let key in member){
+            if (key == 'favors'){
+                for (let f of member['favors']){
+                    console.log(f);
+                }
+            }else{
+                console.log(`${key} : ${member[key]}`);
+            }
+        }
+         
+        </script>
+</body>
+</html>

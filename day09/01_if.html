@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>조건문</h1>
+    <!-- 
+        if / switch : java와 완전히 동일한 문법 구조를 가짐
+        if, else, else if 전부 동일
+    -->
+
+    <fieldset>
+        <legend>홀짝 판별</legend>
+        숫자입력 : <input type="text" id="num"><br>
+        <button id="btn">판별</button>
+        <button>지우기</button>
+    </fieldset>
+    <h1 id="printResult">홀수 vs 짝수 => </h1>
+
+    <script>
+        // 값이 없거나 문자면 => 오류 메세지 띄움
+        // isNaN() => 숫자가 아니면 true, 숫자면 false
+        // num.trim() === ''
+        // js => isBlank() 함수가 없어서 보통 헬퍼함수를 따로 만들어서 써야 함. 
+        // js => isEmpty() 도 없음.
+        const printResult = document.getElementById('printResult');
+        const num = document.getElementById('num');
+        let print = printResult.innerText; // 홀수 vs 짝수 => 
+
+        document.getElementById('btn').addEventListener('click', clickEvent);
+
+        function clickEvent(){
+            printResult.innerText = print;
+            let str='';
+            let num1 = num.value;
+            if(isBlank(num1) || isEmpty(num1)){
+                str='값이 없습니다.';
+            }else if(isNaN(num1)){
+                str='숫자만 입력 가능합니다.';
+            }else{
+                num1 = Number(num1);
+                str = num1 % 2==0 ? '짝수' : '홀수';
+            }
+            printResult.innerText += str;
+
+        }
+
+        // 헬퍼함수 따로 만들어서 써야 함. 
+        function isBlank(p) {
+            return p == '' || p.trim()==='';
+        }
+
+        // 헬퍼함수 따로 만들어서 써야 함. 
+        function isEmpty(p){
+            return p == null || p == undefined;
+        }
+    </script>
+</body>
+</html>

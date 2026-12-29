@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>가위 바위 보 게임 10번 하여 승률을 출력</h1>
+    <button id="btn">가위바위보</button>
+    <h3>
+        10게임의 승률은 <span id="result"></span>% 입니다.
+    </h3>
+    <ol id="ol"></ol>
+    <h3 id="h3"></h3>
+
+    <script>
+        // 가위바위보 10번
+        // com = random / player = random
+        // 0가위 1바위 2보
+        // 승률 계산은 (승/(10-무))*100 소수 둘째자리까지 표현
+        // ol => com 가위 / player 보 => player 패
+        // h3 => wis: / draw / lose; 플레이어 기준
+        const ol = document.getElementById('ol');
+        const result = document.getElementById('result');
+        const h3 = document.getElementById('h3');
+        
+
+        const play = ['가위', '바위', '보'];
+        document.getElementById('btn').addEventListener('click', () => {
+            let game = '';
+            let com='';
+            let player='';
+            let win=0;
+            let draw=0;
+            let lose=0;
+            let r='';
+            for (let i=1; i<=10; i++){
+                game+='<li>';
+                com = Math.floor(Math.random()*3);
+                console.log(play[com]);
+                player = Math.floor(Math.random()*3);
+                console.log(play[player]);
+                //비교
+                if (com==player) {
+                    r= 'draw';
+                    draw++;
+                } else if (com ==0 && player ==1 || com == 1 && player == 2 || com==2 && player == 0) {
+                    r= 'win';
+                    win++;
+                } else if (com ==1 && player ==0 || com == 2 && player == 1 || com==0 &&player == 2){
+                   r= 'lose';
+                    lose++;
+                };
+
+                 game += `player : ${play[player]} / com : ${play[com]} => ${r} </li>`;
+            }
+
+            ol.innerHTML = game;
+
+            h3.innerText = `win: ${win} / draw : ${draw} / lose : ${lose}`
+            result.innerText= `${(win/(10-draw)*100).toFixed(2)}`
+
+
+        });
+
+    </script>
+</body>
+</html>

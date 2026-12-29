@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .key, ul{
+            width: 150px;
+            padding: 15px;
+            border: 1px solid black;
+            border-radius: 10px;
+            margin: 3px;
+        }
+        ul{
+            list-style: none;
+        }
+        ul>li{
+            padding-left: 30px;
+        }
+    </style>
+</head>
+<body>
+    <h1>향상된 for문 연습</h1>
+    <button id="btn">출력</button>
+    <div id="result">
+        
+    </div>
+    
+    <script>
+        const musician = {
+            name: 'IU',
+            age : 20,
+            add: '서울',
+            playlist: ['너랑나','좋은날','밤편지']
+        }
+
+
+        // <div class="key">이름 : IU</div>
+        // <div class="key">나이 : 20</div>
+        // <div class="key">주소 : 서울</div>
+        // <ul>
+        //     playlist:
+        //     <li>111</li>
+        //     <li>222</li>
+        //     <li>333</li>
+        // </ul>
+
+
+        document.getElementById('btn').addEventListener('click', ()=>{
+            let str ='';
+            for(let key in musicia) {
+                if (key == 'playlist'){
+                    str+=`<ul>`;
+                    str+= `${key} : `;
+                    for (let f of musician[key]) {
+                        str=+`<li>${f}</li>`;
+                    }
+                }else{
+                    str+=`<div class="key">${key} : ${musician[key]}</div>`;
+                }
+            }
+        })
+    </script>
+</body>
+</html>

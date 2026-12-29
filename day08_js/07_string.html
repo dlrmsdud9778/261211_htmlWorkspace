@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>string : 가장 많이 다루는 데이터 타입</h1>
+
+    <script>
+        let str = 'apple, banana, orange';
+        console.log(str.slice(0,5));
+        console.log(str.slice(7,13));
+        console.log(str.substr(7,6));
+        console.log(str.slice(-6));
+        console.log(str.substr(-6)); // 안됨!
+        console.log('----------------------');
+
+        let str2 = 'Hello java world java'
+        console.log(str2.replace('java', 'javascript'));
+        console.log(str2.replaceAll('java', 'javascript'));
+        console.log(str2.replace(/java/g, 'javascript'));
+
+        let padText = 'abc';
+        console.log(padText.padStart(10,'-'));
+        console.log(padText.padEnd(10,'-'));
+
+        let rNum = '010101-3123456';
+        let id = rNum.slice(0, rNum.indexOf("-")+2);
+        console.log(id.padEnd(rNum.length, "*"));
+
+        // 성별 : 삼항연산자
+        let gender = rNum.charAt(rNum.indexOf("-")+1);
+        console.log((gender === '1' || gender === '3') ? "남" : "여");
+
+        // 대소문자 변환 toLowerCase / toUpperCase
+        console.log("ABC".toLowerCase());
+        console.log(str.split(","));
+    </script>
+</body>
+</html>
